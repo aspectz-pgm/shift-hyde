@@ -1,0 +1,21 @@
+{
+  "name": "exomap-monorepo",
+  "private": true,
+  "packageManager": "pnpm@10.33.1",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --stream --filter @exomap/api --filter @exomap/mobile dev",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @exomap/api test",
+    "dev:api": "pnpm --filter @exomap/api dev",
+    "dev:mobile": "pnpm --filter @exomap/mobile start",
+    "db:up": "docker compose up -d",
+    "db:create": "pnpm --filter @exomap/api db:create",
+    "db:generate": "pnpm --filter @exomap/api db:generate",
+    "db:migrate": "pnpm --filter @exomap/api db:migrate",
+    "db:push": "pnpm --filter @exomap/api db:push",
+    "db:setup": "pnpm --filter @exomap/api db:setup"
+  }
+}

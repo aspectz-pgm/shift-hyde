@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "ExoMap",
+    "slug": "exomap",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "exomap",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0D12",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "ExoMap ใช้ตำแหน่ง GPS เพื่อการนำทางแบบเรียลไทม์และแจ้งเตือนจุดเลี้ยว"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

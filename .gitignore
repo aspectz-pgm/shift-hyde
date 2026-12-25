@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.turbo/
+.expo/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+drizzle/meta/_journal.json.bak
+android/
+ios/
+web-build/
+
+/.docs
