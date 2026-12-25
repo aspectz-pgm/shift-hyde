@@ -1,17 +1,7 @@
-import {
-  AddWaypointArgsSchema,
-  OUT_OF_DOMAIN_REFUSAL_TH,
-  RequestAlternativeRouteArgsSchema,
-  SearchPlacesAlongRouteArgsSchema,
-  type AiActionCardPayload,
-  type CompactContextSnapshot,
-  type DomainGuardrailResult,
-  type RouteData,
-  type TripState
-} from '@exomap/shared';
-import type { ILlmAdapter, LlmToolCall } from '../adapters/llm/llm.interface';
-import type { TripStateStore } from '../repositories/trip-state.redis';
 import type { RoutePlannerService } from './route-planner.service';
+import type { TripStateStore } from '../repositories/trip-state.redis';
+import type { ILlmAdapter, LlmToolCall } from '../adapters/llm/llm.interface';
+import { AddWaypointArgsSchema, OUT_OF_DOMAIN_REFUSAL_TH, RequestAlternativeRouteArgsSchema, SearchPlacesAlongRouteArgsSchema, type AiActionCardPayload, type CompactContextSnapshot, type DomainGuardrailResult, type RouteData, type TripState } from '@exomap/shared';
 
 export const COPILOT_SYSTEM_INSTRUCTION = `
 คุณคือ ExoMap AI Copilot ผู้ช่วยนำทางส่วนตัวขณะขับขี่
